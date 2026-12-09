@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-09-30T00:00:00Z",
+  "requirements": [
+    {
+      "requirement": "C-1",
+      "revision_id": "C-1-r1",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "retired_at": "2026-09-01T00:00:00Z",
+      "criteria": [
+        {
+          "kind": "review",
+          "ttl_days": 30,
+          "distinct_sources": 1
+        }
+      ]
+    },
+    {
+      "requirement": "C-1",
+      "revision_id": "C-1-r2",
+      "effective_at": "2026-09-01T00:00:00Z",
+      "criteria": [
+        {
+          "kind": "review",
+          "ttl_days": 20,
+          "distinct_sources": 2
+        }
+      ]
+    },
+    {
+      "requirement": "C-2",
+      "revision_id": "C-2-r1",
+      "effective_at": "2026-09-01T00:00:00Z",
+      "criteria": [
+        {
+          "kind": "declaration",
+          "ttl_days": 20,
+          "distinct_sources": 1
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "R1",
+      "requirement": "C-1",
+      "revision_id": "C-1-r1",
+      "kind": "review",
+      "source": "audit",
+      "outcome": "satisfied",
+      "observed_at": "2026-08-21T00:00:00Z"
+    },
+    {
+      "id": "R2",
+      "requirement": "C-1",
+      "revision_id": "C-1-r2",
+      "kind": "review",
+      "source": "audit",
+      "outcome": "satisfied",
+      "observed_at": "2026-09-16T00:00:00Z"
+    },
+    {
+      "id": "R3",
+      "requirement": "C-1",
+      "revision_id": "C-1-r2",
+      "kind": "review",
+      "source": "operations",
+      "outcome": "not_satisfied",
+      "observed_at": "2026-09-23T00:00:00Z"
+    },
+    {
+      "id": "R4",
+      "requirement": "C-2",
+      "revision_id": "C-2-r1",
+      "kind": "declaration",
+      "source": "design",
+      "outcome": "satisfied",
+      "observed_at": "2026-09-17T00:00:00Z",
+      "expires_at": "2026-09-30T00:00:00Z"
+    },
+    {
+      "id": "R5",
+      "requirement": "C-2",
+      "revision_id": "C-2-r1",
+      "kind": "declaration",
+      "source": "release",
+      "outcome": "satisfied",
+      "observed_at": "2026-09-27T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "role": "NCCS Telecom Security Intern",
+  "project": "telecom-control-coverage",
+  "tests_passed": 10,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "650c743f9917fbe989b1e0245be4b28281b3f874cfe90c974a0815d76530e105",
+      "output_sha256": "3a53a3d14ce49adf79905028c1f9aaa91f7c41790deb8749cfd08d6cc89e8630",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "as_of",
+        "controls",
+        "covered",
+        "orphaned_evidence",
+        "total"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "4f779d93ffd5237968654a29761c706fd79c3b2889dd9f5bafdbcfebdd21e7fb",
+      "output_sha256": "ac1347e025e54ba0dd76d85bdf82c1277ef4b309d2bf4637b6aed203017689e2",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "as_of",
+        "covered_count",
+        "ignored",
+        "requirements"
+      ]
+    }
+  }
+}

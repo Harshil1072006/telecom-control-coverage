@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-04-05T00:00:00Z",
+  "controls": [
+    {
+      "id": "T-01",
+      "required_kinds": [
+        "review",
+        "record"
+      ],
+      "max_age_days": 30
+    },
+    {
+      "id": "T-02",
+      "required_kinds": [
+        "review"
+      ],
+      "max_age_days": 30
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV1",
+      "control": "T-01",
+      "kind": "review",
+      "status": "approved",
+      "collected_at": "2026-04-01T00:00:00Z"
+    },
+    {
+      "id": "EV2",
+      "control": "T-01",
+      "kind": "record",
+      "status": "approved",
+      "collected_at": "2026-03-06T00:00:00Z"
+    },
+    {
+      "id": "EV3",
+      "control": "T-02",
+      "kind": "review",
+      "status": "approved",
+      "collected_at": "2026-02-01T00:00:00Z"
+    },
+    {
+      "id": "EV4",
+      "control": "T-99",
+      "kind": "review",
+      "status": "approved",
+      "collected_at": "2026-04-01T00:00:00Z"
+    }
+  ]
+}

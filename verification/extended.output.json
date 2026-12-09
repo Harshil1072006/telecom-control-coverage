@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-09-30T00:00:00+00:00",
+  "covered_count": 1,
+  "ignored": [
+    {
+      "id": "R1",
+      "reason": "inactive_requirement_revision"
+    }
+  ],
+  "requirements": [
+    {
+      "criteria": [
+        {
+          "excluded": {},
+          "kind": "review",
+          "required_source_count": 2,
+          "source_votes": {
+            "audit": [
+              {
+                "id": "R2",
+                "outcome": "satisfied"
+              }
+            ],
+            "operations": [
+              {
+                "id": "R3",
+                "outcome": "not_satisfied"
+              }
+            ]
+          },
+          "status": "conflict"
+        }
+      ],
+      "requirement": "C-1",
+      "revision_id": "C-1-r2",
+      "status": "conflict"
+    },
+    {
+      "criteria": [
+        {
+          "excluded": {
+            "R4": "expired"
+          },
+          "kind": "declaration",
+          "required_source_count": 1,
+          "source_votes": {
+            "release": [
+              {
+                "id": "R5",
+                "outcome": "satisfied"
+              }
+            ]
+          },
+          "status": "covered"
+        }
+      ],
+      "requirement": "C-2",
+      "revision_id": "C-2-r1",
+      "status": "covered"
+    }
+  ]
+}

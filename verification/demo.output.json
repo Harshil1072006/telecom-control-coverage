@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-04-05T00:00:00+00:00",
+  "controls": [
+    {
+      "control": "T-01",
+      "excluded": {},
+      "missing_kinds": [],
+      "status": "covered",
+      "usable": {
+        "record": [
+          "EV2"
+        ],
+        "review": [
+          "EV1"
+        ]
+      }
+    },
+    {
+      "control": "T-02",
+      "excluded": {
+        "EV3": "stale"
+      },
+      "missing_kinds": [
+        "review"
+      ],
+      "status": "gap",
+      "usable": {}
+    }
+  ],
+  "covered": 1,
+  "orphaned_evidence": [
+    "EV4"
+  ],
+  "total": 2
+}
